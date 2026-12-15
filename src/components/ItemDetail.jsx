@@ -6,7 +6,7 @@ export default function ItemDetail({ item, onClose }) {
   return (
     <div>
       <h2>{item.name}</h2>
-      <p>Price: ${item.price}</p>
+      <p>{item.price}</p>
       {item.description && <p>{item.description}</p>}
       <button type="button" onClick={onClose}>
         Back
