@@ -30,11 +30,11 @@ export default function AddItemForm({ onAdd }) {
         />
       </div>
       <div>
-        <label htmlFor="item-price">Price</label>
+        <label htmlFor="item-cost">Cost</label>
         <input
-          id="item-price"
+          id="item-cost"
           type="number"
-          placeholder="Price"
+          placeholder="Cost"
           value={price}
           onChange={(e) => setPrice(e.target.value)}
         />
